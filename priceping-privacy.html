@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PricePing (프라이스핑) — Privacy Policy / 개인정보처리방침</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; background: #0F172A; color: #F1F5F9; max-width: 780px; margin: 0 auto; padding: 36px 20px; line-height: 1.7; }
+    h1, h2 { color: #38BDF8; }
+    h2 { margin-top: 28px; font-size: 1.15rem; }
+    .meta { color: #94A3B8; font-size: 0.9rem; margin-bottom: 24px; }
+    .card { background: #1E293B; border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 22px; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #34D399; }
+    hr { border: none; border-top: 1px solid rgba(255,255,255,0.12); margin: 36px 0; }
+  </style>
+</head>
+<body>
+  <h1>프라이스핑 (PricePing) 개인정보처리방침</h1>
+  <p class="meta">시행일: 2026년 12월 3일 · 운영자: Loupe Apps Studio · 패키지명: <code>kr.priceping.assistant</code> · 문의: <a href="mailto:confiar89@gmail.com">confiar89@gmail.com</a></p>
+
+  <div class="card">
+    <h2>1. 수집하지 않는 정보 (무회원·로컬 중심 설계)</h2>
+    <p>프라이스핑(PricePing)은 회원가입이나 로그인이 필요 없으며, 이름·이메일·전화번호·결제/카드 정보·정밀 위치(GPS)·연락처·광고 ID(AD_ID) 등 개인을 식별할 수 있는 어떠한 정보도 수집하거나 판매하지 않습니다.</p>
+
+    <h2>2. 실시간 가격 조회를 위한 일시적 처리 (Ephemeral Processing)</h2>
+    <ul>
+      <li><strong>검색어 및 공유 링크 처리:</strong> 사용자가 입력한 상품 검색어 또는 안드로이드 '공유하기'로 전달한 쇼핑몰 링크는 실시간 최저가 비교 및 상품명 추출을 위해 HTTPS 암호화 통신으로 중계 서버(Cloudflare Workers)에 전송됩니다. 중계 서버는 메모리에서 실시간으로 결과를 조회한 뒤 즉시 폐기하며, 검색어나 사용자 IP를 데이터베이스나 영구 로그에 저장하지 않습니다. (인기 검색어의 공개 가격 응답만 개인 식별 정보 없이 단기 캐시될 수 있습니다.)</li>
+      <li><strong>다나와(Danawa) 직접 조회 폴백:</strong> 중계 서버에서 다나와 공개 검색 페이지 접근이 일시적으로 제한되는 경우, 앱이 사용자의 기기에서 공개 다나와 검색 페이지를 HTTPS로 직접 조회해 가격 비교 결과를 보완할 수 있습니다. 이때 계정 정보나 개인 식별 정보는 전송되지 않습니다.</li>
+      <li><strong>기기 내 로컬 저장:</strong> 최근 검색 기록(최대 30건)과 찜한 특가 목록(최대 100건)은 오직 사용자의 기기 내부 저장소(AsyncStorage)에만 보관되며 외부 서버로 전송되지 않습니다.</li>
+    </ul>
+
+    <h2>3. 외부 쇼핑몰 이동 및 제휴 마케팅 안내</h2>
+    <p>상품 카드의 구매 버튼 클릭 시 쿠팡, 네이버, 다나와, G마켓, 11번가, SSG닷컴, 이마트몰, 오늘의집, 알리익스프레스 등 외부 쇼핑몰 또는 제휴 링크(쿠팡 파트너스, 애드픽, 링크마인 등)로 이동합니다. 외부 사이트로 이동한 이후의 쿠키 및 개인정보 처리는 해당 쇼핑몰 및 제휴사의 개인정보처리방침을 따릅니다.</p>
+
+    <h2>4. 데이터 보유 기간 및 삭제 방법</h2>
+    <ul>
+      <li>서버에 저장되는 사용자 개인정보는 없습니다(보유 기간 0일).</li>
+      <li>기기에 저장된 최근 검색 기록 및 찜한 특가는 앱 내 <strong>[설정 &gt; 로컬 데이터 관리]</strong> 버튼 또는 각 탭의 '전체 삭제' 기능, 앱 삭제를 통해 언제든지 즉시 삭제할 수 있습니다.</li>
+    </ul>
+
+    <h2>5. 아동의 개인정보 보호</h2>
+    <p>본 서비스는 만 14세 미만(해외 만 13세 미만) 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+    <h2>6. 독립 서비스 및 문의처</h2>
+    <p>프라이스핑은 독립 개발자가 운영하는 가격 비교 유틸리티이며, 앱 내에 표시되는 각 쇼핑몰의 공식 앱이 아닙니다. 개인정보 관련 문의는 <a href="mailto:confiar89@gmail.com">confiar89@gmail.com</a>으로 연락해 주세요.</p>
+  </div>
+
+  <hr />
+
+  <h1>PricePing Privacy Policy (English)</h1>
+  <p class="meta">Effective Date: December 3, 2026 · Developer: Loupe Apps Studio · Package: <code>kr.priceping.assistant</code> · Contact: <a href="mailto:confiar89@gmail.com">confiar89@gmail.com</a></p>
+
+  <div class="card">
+    <h2>1. Zero-Account, No PII Collection</h2>
+    <p>PricePing requires no registration or login and does not collect, store, or sell personally identifiable information (PII), account credentials, payment/financial details, precise GPS location, contacts, or Advertising IDs (AD_ID).</p>
+
+    <h2>2. Ephemeral Search &amp; Share Link Processing</h2>
+    <ul>
+      <li><strong>Search Queries &amp; Shared URLs:</strong> Product search queries and shopping links shared via Android Share Sheet are transmitted over encrypted HTTPS to our Cloudflare Workers relay server solely to fetch real-time public price comparisons and extract product titles. Queries and network routing metadata (such as client IP) are processed ephemerally in memory and are not logged or persisted in any database.</li>
+      <li><strong>Direct Danawa Fallback Lookup:</strong> If relay requests to Danawa are temporarily blocked, the app may directly query public Danawa search pages over HTTPS from the user's device to complete price comparison. No user account or personal identifier is sent.</li>
+      <li><strong>On-Device Local Storage:</strong> Recent search history (up to 30 entries) and saved deals (up to 100 items) are stored solely on your device via local storage and are never uploaded to our servers.</li>
+    </ul>
+
+    <h2>3. External Retailers &amp; Affiliate Links</h2>
+    <p>Tapping a product link opens external third-party retailer pages or disclosed affiliate links (such as Coupang Partners, Adpick, and Linkmine) over HTTPS. Once you leave PricePing, data collection and cookie practices are governed by the respective retailer or affiliate network's privacy policy.</p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>Because PricePing stores no user accounts or personal data on our servers, server retention is zero. All local search history and saved deals can be cleared at any time inside the app under <strong>Settings &gt; Local Data Management</strong> or by uninstalling the app.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>PricePing is not directed at children under 13 (or under 14 in South Korea) and does not knowingly collect data from children.</p>
+
+    <h2>6. Independent Utility Disclaimer &amp; Contact</h2>
+    <p>PricePing is an independent price comparison utility and is not an official app of, operated by, or endorsed by Coupang, Naver, Danawa, 11st, Gmarket, SSG, or any other displayed retailer. For privacy inquiries, email <a href="mailto:confiar89@gmail.com">confiar89@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
