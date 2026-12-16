@@ -26,9 +26,8 @@
 
     <h2>2. 실시간 가격 조회를 위한 일시적 처리 (Ephemeral Processing)</h2>
     <ul>
-      <li><strong>검색어 및 공유 링크 처리:</strong> 사용자가 입력한 상품 검색어 또는 안드로이드 '공유하기'로 전달한 쇼핑몰 링크는 실시간 최저가 비교 및 상품명 추출을 위해 HTTPS 암호화 통신으로 중계 서버(Cloudflare Workers)에 전송됩니다. 중계 서버는 메모리에서 실시간으로 결과를 조회한 뒤 즉시 폐기하며, 검색어나 사용자 IP를 데이터베이스나 영구 로그에 저장하지 않습니다. (인기 검색어의 공개 가격 응답만 개인 식별 정보 없이 단기 캐시될 수 있습니다.)</li>
-      <li><strong>다나와(Danawa) 직접 조회 폴백:</strong> 중계 서버에서 다나와 공개 검색 페이지 접근이 일시적으로 제한되는 경우, 앱이 사용자의 기기에서 공개 다나와 검색 페이지를 HTTPS로 직접 조회해 가격 비교 결과를 보완할 수 있습니다. 이때 계정 정보나 개인 식별 정보는 전송되지 않습니다.</li>
-      <li><strong>기기 내 로컬 저장:</strong> 최근 검색 기록(최대 30건)과 찜한 특가 목록(최대 100건)은 오직 사용자의 기기 내부 저장소(AsyncStorage)에만 보관되며 외부 서버로 전송되지 않습니다.</li>
+      <li><strong>검색어 및 공유 링크 처리:</strong> 사용자가 입력한 상품 검색어 또는 공유한 상품 정보는 실시간 가격 비교 결과 조회 목적으로만 암호화 통신(HTTPS)으로 일시 처리되며, 별도로 저장되거나 개인 식별에 사용되지 않습니다.</li>
+      <li><strong>기기 내 저장 정보:</strong> 최근 검색 기록과 찜한 특가 목록은 사용자 기기 내부에만 보관되며 외부로 전송되지 않습니다.</li>
     </ul>
 
     <h2>3. 외부 쇼핑몰 이동 및 제휴 마케팅 안내</h2>
@@ -58,9 +57,8 @@
 
     <h2>2. Ephemeral Search &amp; Share Link Processing</h2>
     <ul>
-      <li><strong>Search Queries &amp; Shared URLs:</strong> Product search queries and shopping links shared via Android Share Sheet are transmitted over encrypted HTTPS to our Cloudflare Workers relay server solely to fetch real-time public price comparisons and extract product titles. Queries and network routing metadata (such as client IP) are processed ephemerally in memory and are not logged or persisted in any database.</li>
-      <li><strong>Direct Danawa Fallback Lookup:</strong> If relay requests to Danawa are temporarily blocked, the app may directly query public Danawa search pages over HTTPS from the user's device to complete price comparison. No user account or personal identifier is sent.</li>
-      <li><strong>On-Device Local Storage:</strong> Recent search history (up to 30 entries) and saved deals (up to 100 items) are stored solely on your device via local storage and are never uploaded to our servers.</li>
+      <li><strong>Search Queries &amp; Shared Links:</strong> Product search queries and shared shopping links are processed ephemerally over encrypted HTTPS solely to retrieve real-time price comparison results and are not stored as personal records.</li>
+      <li><strong>On-Device Storage:</strong> Recent search history and saved deals are stored exclusively on your device and are never uploaded externally.</li>
     </ul>
 
     <h2>3. External Retailers &amp; Affiliate Links</h2>
