@@ -27,8 +27,8 @@
 
     <h2>2. 실시간 가격 조회를 위한 일시적 처리 (Ephemeral Processing)</h2>
     <ul>
-      <li><strong>검색어·링크 상품명 추출 및 가격 변동 확인:</strong> 사용자가 입력하거나 쇼핑몰 상품 페이지/공유 링크에서 비교를 요청한 검색어와 찜한 특가 상품의 가격 확인 요청은 실시간 최저가 조회 목적으로만 암호화 통신(HTTPS)으로 일시 처리된 뒤 즉시 폐기됩니다.</li>
-      <li><strong>서버 미저장:</strong> 입력한 검색어, 상품명, 열람 중인 페이지 URL은 서버 데이터베이스나 로그에 별도로 저장되지 않습니다.</li>
+      <li><strong>검색어·상품명 자동 비교 및 가격 변동 확인:</strong> 사용자가 직접 입력한 검색어, 링크 상품명 추출 요청, 찜한 특가 가격 확인 요청과 함께 지원 쇼핑몰 상품 페이지 방문 시 플로팅 위젯의 자동 가격 비교 기능(기본 켜짐, 확장 프로그램 [설정] 및 사이트별 숨기기로 언제든지 해제 가능)을 통해 추출된 <strong>현재 페이지의 상품명</strong>이 실시간 최저가 조회 목적으로만 암호화 통신(HTTPS)으로 중계 서버에 일시 전송된 뒤 즉시 폐기됩니다.</li>
+      <li><strong>서버 미저장:</strong> 일시 처리된 검색어·상품명 및 열람 중인 페이지 URL은 서버 데이터베이스나 로그에 별도로 저장되지 않습니다.</li>
       <li><strong>일반 웹 검색 보호:</strong> 쇼핑 탭이 아닌 일반 네이버 통합검색(`search.naver.com`) 페이지에서는 사용자 검색어를 자동으로 외부 서버에 전송하지 않습니다.</li>
     </ul>
 
@@ -63,7 +63,7 @@
 
     <h2>2. Ephemeral Price Lookup Processing</h2>
     <ul>
-      <li><strong>Search Queries, Share Links &amp; Price Alerts:</strong> Product search keywords, link-compare requests, and periodic price checks for opted-in saved deals are transmitted over HTTPS strictly to retrieve real-time price comparison data and are discarded immediately after processing.</li>
+      <li><strong>Search Queries, Floating Auto-Compare &amp; Price Alerts:</strong> Product search keywords, link-compare requests, opted-in saved deal price checks, and (when the floating widget's automatic comparison option is enabled — default on, configurable off in Settings) the current product title extracted on supported shopping pages are transmitted over encrypted HTTPS to our API proxy strictly to retrieve real-time price comparison data and are discarded immediately.</li>
       <li><strong>No Query or URL Storage:</strong> Search terms, product titles, and visited page URLs are never stored in server databases or logs.</li>
       <li><strong>General Web Search Guard:</strong> Auto-search is disabled on general web search pages (<code>search.naver.com</code> unless explicitly on the shopping tab).</li>
     </ul>
